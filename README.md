@@ -1,5 +1,8 @@
 # Home Assistant
 
+> [!IMPORTANT]
+> Archived. Content has been folded into [cdriehuys/home-network](https://github.com/cdriehuys/home-network)
+
 My Home Assistant config.
 
 ## Usage
